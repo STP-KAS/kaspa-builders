@@ -1,7 +1,7 @@
 # KaspaDollar (announced stablecoin initiative)
 
 **Chip:** `claim`. Third-party initiative. **Not Kaspa core. Not a KIP. Not a KCC. Not an endorsement.**
-**Last checked:** 2026-11-14 (X and public site reads).
+**Last checked:** 2026-11-15 (X and public site reads).
 
 **The master keeps:** the KaspaDollar current-state row because stp classified it as core on 25 Oct. This entry holds the third-party project detail.
 
@@ -84,6 +84,14 @@ The [roadmap/funding page](https://kaspadollar.com/docs) publishes fundraising a
 
 - [Whitepaper](https://kaspadollar.com/whitepaper), [design page](https://kaspadollar.com/how-it-works) and [roadmap/funding](https://kaspadollar.com/docs) pages show the same text as the 13 Nov read. `/whitepaper.pdf` still HTTP 404.
 - Home page funding counter 627,520 of 5,000,000 KAS (12.5% as shown on the page) at the 14 Nov read (596,380, 11.9%, on 13 Nov). The home page now shows "Recent donations" and "Leaderboard" sections; asaefstroem on X: "Leaderboard and QR code has been added ser!" ([2121268742177128722](https://x.com/asaefstroem/status/2121268742177128722), 13 Nov 15:47:34Z).
+
+## 14 to 15 Nov 2026: funding counter (site read 15 Nov 07:41 CET, server Date 06:41:57Z; not desk-checked)
+
+**Caveat: third-party, not audited, not desk-checked; the authors' own words.**
+
+- [Whitepaper](https://kaspadollar.com/whitepaper), [design page](https://kaspadollar.com/how-it-works) and [roadmap/funding](https://kaspadollar.com/docs) pages show the same text as the 14 Nov read (the roadmap page still says the fundraiser "closes on 1 January 2027"). `/whitepaper.pdf` still HTTP 404.
+- Home page funding counter 639,810 of 5,000,000 KAS (12.7% as shown on the page) at the 15 Nov read (627,520, 12.5%, on 14 Nov). The "Recent donations" and "Leaderboard" sections were not in the served home page HTML at this read.
+- KaspaDollar on X ([2121577709294043570](https://x.com/KaspaDollar/status/2121577709294043570), 14 Nov 12:15:17Z): "628,030 of 5,000,000 $KAS has been raised with over 800 donations." asaefstroem, replying to a question about the 1 January end ([2121587962475606338](https://x.com/asaefstroem/status/2121587962475606338), 12:56:02Z): "A raise needs an end date. Building this properly means some of us leaving our jobs to work on this full time, and that is impossible to do if the raise stays open without a deadline."
 
 ## Limits and sources
 

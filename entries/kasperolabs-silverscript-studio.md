@@ -111,3 +111,11 @@ Both are the author's own posts. Each ends with a media link (`t.co`) that was n
 
 - kasperolabs/silverscript-studio main [`01d85f0b`](https://github.com/kasperolabs/silverscript-studio/commit/01d85f0b0615607cb0e9027290c13b68ae9f4428) (9 Nov 22:36:32Z) "Add Scan badge API docs": `docs/scan-badges/README.md` with NACHO and TreeHouse examples and badge PNGs (official, standard, can-mint, can-burn, can-freeze, issuer-controlled, not-indexed, does-not-apply).
 - kaspa-redteam unchanged at `c4ec1ba5`.
+
+## 14 Nov 2026: kaspa-agent-notes (GitHub read 15 Nov ~07:45 CET; not desk-checked)
+
+**Caveat: third-party, not audited, not desk-checked; the authors' own words.**
+
+- [kasperolabs/kaspa-agent-notes](https://github.com/kasperolabs/kaspa-agent-notes): created 14 Nov 11:52:09Z, MIT licence, 3 commits; main [`02e5f6ab`](https://github.com/kasperolabs/kaspa-agent-notes/commit/02e5f6abf38ee57a557d1d058938a8557f529b28) (12:55:07Z) "Added launcher recommendations". Files `00-agent-rules.md` to `17-token-launchers.md`, `AGENTS.md`, `llms.txt` and `llms-full.txt`.
+- Announced on X [2121589521447858187](https://x.com/KasperoLabs/status/2121589521447858187) (14 Nov 13:02:13Z): "Best practices, code snippets tested on mainnet, lessons learned and failure modes, from building wallets, covenants, an indexer, token launchers, payment flows and a red team tool. It's written for coding agents to read before they write code".
+- kaspa-redteam unchanged at `c4ec1ba5`; SilverScript Studio unchanged at `01d85f0b`. Not run here.

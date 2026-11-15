@@ -188,3 +188,10 @@ Read 20 Oct ~07:55 CEST from the commit list (31 commits on `master` from 19 Oct
 - Current master [`694868de`](https://github.com/RossKU/kob/commit/694868deae2af919253986c85b90914349ac2933) (14 Nov 06:16:07Z, "web: no new toast on screen while a flow card shows"); 322 commits ahead of `9c0bd2fa`, most of them "plain docs" passes and web UI changes.
 - Other commit messages include: "Correct the docs: one testnet-10 deployment on both hosts"; "x402: refuse a swap whose lock time equals the virtual DAA score"; "x402: credit a foreign intent spend only on the router-pinned output"; "kobd: bound the Borsh vector pre-allocation (vendor workflow-serializer)"; "api: tighten the KAS/USD sanity ceiling from 1000 to 10"; "wallet: ask the wallet's own node before a fresh input is signed"; "wallet: record what Kaspire 0.5.31 checks before it signs"; "e2e-real: KasWare 0.11.5 and the Portfolio tabs; TN10 run of 2026-11-14".
 - Tag remains v0.1.0.
+
+## 14 Nov 2026: master tip `f433be75` (GitHub read 15 Nov ~07:45 CET; not desk-checked)
+
+**Caveat: third-party, not audited, not desk-checked; the authors' own words.**
+
+- Current master [`f433be75`](https://github.com/RossKU/kob/commit/f433be75e723b2333f0bb5d21e72af9a665d35c9) (14 Nov 09:10:55Z, "docs: x402 specs name the v2 authorization versions of the code"); 3 commits ahead of `694868de`, the other two "kob-cli: cancel and sweep print token ids in full" and "kob-protocol: gate the measuring budget on the engine feature".
+- Tag remains v0.1.0.
