@@ -1,7 +1,7 @@
 {
   "repo": "STP-KAS/kaspa-builders",
   "companion": "https://github.com/STP-KAS/kaspa-master-file",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "scope": "Third-party Kaspa builders, products, community accounts and research, and stp's own apps, under the master/builders split rule of 4 Oct 2026. Not Kaspa core, not KIPs, not endorsements.",
   "chips": {
     "experiment": "Code exists and part of it was checked (on chain or by a build); research, not a product.",
@@ -300,7 +300,7 @@
       "url": "https://github.com/forbole/kastle/pull/420",
       "page": "entries/wallets-kcc20.md",
       "chip": "catalog",
-      "note": "Third-party wallet work. Catch-up window 15 Nov to 13 Dec. Kastle releases v2.63.0 https://github.com/forbole/kastle/releases/tag/v2.63.0 (16 Nov 06:46:27Z; first listed feature \"KRC-20 to KCC-20 migration guide before KAT Bridge\"), v2.63.1 https://github.com/forbole/kastle/releases/tag/v2.63.1 (17 Nov 10:27:51Z; first fix \"**erc20-send:** exact balance check\"), v2.63.2 https://github.com/forbole/kastle/releases/tag/v2.63.2 (19 Nov 09:51:09Z; \"**signer:** sign with the derivation that owns the account address\") and v2.64.0 https://github.com/forbole/kastle/releases/tag/v2.64.0 (2 Dec 08:36:44Z; first listed feature \"**api:** Kasware-compatible signPskt for covenant spends\"). Release PR #454 https://github.com/forbole/kastle/pull/454 merged 16 Nov 06:46:09Z; #463 https://github.com/forbole/kastle/pull/463 and #464 https://github.com/forbole/kastle/pull/464 merged 16 Nov 02:42:37Z and 02:43:09Z. Current main 61b8f7ec https://github.com/forbole/kastle/commit/61b8f7ec837d54bb7336b01998a47f2df27c82c7 (2 Dec 08:36:21Z, \"chore(main): release 2.64.0 (#476)\"), 38 commits after fe813ad2 (compare https://github.com/forbole/kastle/compare/fe813ad2...61b8f7ec). Open: #519 https://github.com/forbole/kastle/pull/519 \"feat(zkas): hosted ZKAS v1 — signer at cb03295, hosted daemon, watch and delete\" (leobragaz, 10 Dec) and #521 https://github.com/forbole/kastle/pull/521 (13 Dec); issue #446 https://github.com/forbole/kastle/issues/446 still open. Kaspire Android v0.11.158 https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/v0.11.158 (12 Dec 16:57:41Z), notes headed \"KaspaCom legacy escrow on Android\"; browser extension extension-v0.5.35 https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/extension-v0.5.35 (9 Dec 20:16:24Z), first item \"**KCC20 recovery:** Abort an interrupted saved transfer directly from the extension.\" Kaspire main 95bb15ef https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/commit/95bb15ef106daef2f55dd1dee4dc8ef2f5ba8688 (12 Dec 16:53:55Z). Releases between are on each releases page; earlier detail is in the prior cells. Release notes only; not desk-tested. Prior cell (to 13 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-13-dec-2026.",
+      "note": "Third-party wallet work. Catch-up window 15 Nov to 13 Dec. Kastle releases v2.63.0 https://github.com/forbole/kastle/releases/tag/v2.63.0 (16 Nov 06:46:27Z; first listed feature \"KRC-20 to KCC-20 migration guide before KAT Bridge\"), v2.63.1 https://github.com/forbole/kastle/releases/tag/v2.63.1 (17 Nov 10:27:51Z; first fix \"**erc20-send:** exact balance check\"), v2.63.2 https://github.com/forbole/kastle/releases/tag/v2.63.2 (19 Nov 09:51:09Z; \"**signer:** sign with the derivation that owns the account address\") and v2.64.0 https://github.com/forbole/kastle/releases/tag/v2.64.0 (2 Dec 08:36:44Z; first listed feature \"**api:** Kasware-compatible signPskt for covenant spends\"). Release PR #454 https://github.com/forbole/kastle/pull/454 merged 16 Nov 06:46:09Z; #463 https://github.com/forbole/kastle/pull/463 and #464 https://github.com/forbole/kastle/pull/464 merged 16 Nov 02:42:37Z and 02:43:09Z. Current main 2cf9038c https://github.com/forbole/kastle/commit/2cf9038cc7b5e2dc704bd562c5b5b16b6c48fe5f (14 Dec 04:16:41Z, \"fix(price): a full disk must not file a storage write as an app error (KASTLE-4Z) (#521)\"), 39 commits after fe813ad2 (compare https://github.com/forbole/kastle/compare/fe813ad2...2cf9038c). #521 https://github.com/forbole/kastle/pull/521 (leobragaz) merged 14 Dec 04:16:42Z; release PR #522 https://github.com/forbole/kastle/pull/522 \"chore(main): release 2.64.1\" opened 04:17:20Z and is open, with no release published (latest release v2.64.0). Open: #519 https://github.com/forbole/kastle/pull/519 \"feat(zkas): hosted ZKAS v1 — signer at cb03295, hosted daemon, watch and delete\" (leobragaz, 10 Dec); issue #446 https://github.com/forbole/kastle/issues/446 still open. Kaspire Android v0.11.158 https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/v0.11.158 (12 Dec 16:57:41Z), notes headed \"KaspaCom legacy escrow on Android\"; browser extension extension-v0.5.35 https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/extension-v0.5.35 (9 Dec 20:16:24Z), first item \"**KCC20 recovery:** Abort an interrupted saved transfer directly from the extension.\" Kaspire main 95bb15ef https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/commit/95bb15ef106daef2f55dd1dee4dc8ef2f5ba8688 (12 Dec 16:53:55Z). Releases between are on each releases page; earlier detail is in the prior cells. Release notes only; not desk-tested. Prior cell (to 14 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-14-dec-2026.",
       "sources": [
         "https://github.com/forbole/kastle",
         "https://github.com/forbole/kastle/pull/369",
@@ -364,9 +364,12 @@
         "https://github.com/forbole/kastle/commit/fe813ad2d323d018ffdfe0cfaf4600eaec74a4a6",
         "https://github.com/forbole/kastle/pull/462",
         "https://github.com/forbole/kastle/pull/463",
-        "https://github.com/forbole/kastle/pull/464"
+        "https://github.com/forbole/kastle/pull/464",
+        "https://github.com/forbole/kastle/commit/2cf9038cc7b5e2dc704bd562c5b5b16b6c48fe5f",
+        "https://github.com/forbole/kastle/pull/521",
+        "https://github.com/forbole/kastle/pull/522"
       ],
-      "checked": "2026-11-15"
+      "checked": "2026-12-14"
     },
     {
       "name": "OpenMiner reference (elldeeone)",
@@ -538,16 +541,17 @@
       "url": "https://github.com/supertypo/simply-kaspa-dnsseeder/releases/tag/v0.9.6",
       "page": "entries/node-tools-third-party.md",
       "chip": "catalog",
-      "note": "supertypo/simply-kaspa-dnsseeder v0.9.6 (25 Sep 07:03Z): dead nodes were kept alive by gossip alone; not kaspanet/dnsseeder (https://github.com/supertypo/simply-kaspa-dnsseeder/releases/tag/v0.9.6). getumbrel/umbrel-apps#6120 (elldeeone, 26 Sep 09:35Z) updates the Umbrel rusty-kaspad app to v2.1.0; merged 2 Oct 01:43:11Z as 06b2b988 (https://github.com/getumbrel/umbrel-apps/pull/6120; https://github.com/getumbrel/umbrel-apps/commit/06b2b9883f0c05574d34d7efd4ef9205f1a33208). 5 Oct: elldeeone https://x.com/elldeeone/status/2106703706003808697 (4 Oct 11:11Z): \"https://t.co/XrEyPp2T17 is back\" (link resolves to kasnodes.com); KasNodes is a public-node crawler and map; the site's counts are not recounted. 6 Oct: Magma-Devs/lava-specs#181 merged 5 Oct 18:15Z (90bad925): Lava chain spec kaspa.json, KASPA mainnet and KASPAT Testnet 10, over the kaspa-rest-server REST API (PR: kaspad gRPC is one bidirectional stream, wRPC is not JSON-RPC 2.0). Ticket named 'Add Kaspa spec (Kraken)'; vertex says that is only the ticket's name (https://x.com/KaspaScopio/status/2107226972396917109). Not tested by the desk. Prior cell (to 7 Nov): [SNAPSHOT-HISTORY](https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#prior-cell-third-party-node-tools-to-7-nov-2026-umbrel-apps6120-status-correction).",
+      "note": "supertypo/simply-kaspa-dnsseeder v0.9.6 (25 Sep 07:03Z): dead nodes were kept alive by gossip alone; not kaspanet/dnsseeder (https://github.com/supertypo/simply-kaspa-dnsseeder/releases/tag/v0.9.6). getumbrel/umbrel-apps#6120 (elldeeone, 26 Sep 09:35Z) updates the Umbrel rusty-kaspad app to v2.1.0; merged 2 Oct 01:43:11Z as 06b2b988 (https://github.com/getumbrel/umbrel-apps/pull/6120; https://github.com/getumbrel/umbrel-apps/commit/06b2b9883f0c05574d34d7efd4ef9205f1a33208). 5 Oct: elldeeone https://x.com/elldeeone/status/2106703706003808697 (4 Oct 11:11Z): \"https://t.co/XrEyPp2T17 is back\" (link resolves to kasnodes.com); KasNodes is a public-node crawler and map; the site's counts are not recounted. 6 Oct: Magma-Devs/lava-specs#181 merged 5 Oct 18:15Z (90bad925): Lava chain spec kaspa.json, KASPA mainnet and KASPAT Testnet 10, over the kaspa-rest-server REST API (PR: kaspad gRPC is one bidirectional stream, wRPC is not JSON-RPC 2.0). Ticket named 'Add Kaspa spec (Kraken)'; vertex says that is only the ticket's name (https://x.com/KaspaScopio/status/2107226972396917109). Not tested by the desk. Prior cell (to 7 Nov): [SNAPSHOT-HISTORY](https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#prior-cell-third-party-node-tools-to-7-nov-2026-umbrel-apps6120-status-correction). supertypo/simply-kaspa-indexer v2.4.0 https://github.com/supertypo/simply-kaspa-indexer/releases/tag/v2.4.0 (14 Dec 00:48:09Z, tag target 4650b542): the release notes list per-processor checkpoints, \"Only a missing checkpoint falls back to the pruning point\", \"Pruning stops at the first failed step\", \"Database password hidden in logs, url can be set with DATABASE_URL\" and \"Dependency upgrades, rusty-kaspa v2.1.0\"; previous release v2.3.1-beta1 (7 Jul). Release notes only; not desk-tested. Prior cell (to 14 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-14-dec-2026.",
       "sources": [
         "https://github.com/supertypo/simply-kaspa-dnsseeder/releases/tag/v0.9.6",
         "https://github.com/getumbrel/umbrel-apps/pull/6120",
         "https://kasnodes.com/",
         "https://github.com/Magma-Devs/lava-specs/pull/181",
         "https://x.com/KaspaScopio/status/2107194999163027711",
-        "https://x.com/KaspaScopio/status/2107226972396917109"
+        "https://x.com/KaspaScopio/status/2107226972396917109",
+        "https://github.com/supertypo/simply-kaspa-indexer/releases/tag/v2.4.0"
       ],
-      "checked": "2026-11-07"
+      "checked": "2026-12-14"
     },
     {
       "name": "Kas-Smiths product and idea threads",
@@ -629,7 +633,7 @@
       "url": "https://x.com/KaspaDollar/status/2117587606305206610",
       "page": "entries/kaspadollar.md",
       "chip": "claim",
-      "note": "Third-party design, led by @asaefstroem. Fundraiser: the home page https://kaspadollar.com/ shows \"1,151,865 of 5,000,000 KAS has been raised so far\" (23%; read 13 Dec, server Date 19:11:06Z). The docs page https://kaspadollar.com/docs says \"72% pays for building, representing and promoting the project, and the remaining 28% pays for the audit\" and keeps the 1 Jan 2027 close and refund terms. @KaspaDollar 2128096858316906770 https://x.com/KaspaDollar/status/2128096858316906770 (2 Dec 12:00:03Z): \"1,000,000 $KAS, 1000+ donations\"; 2128869480243884421 https://x.com/KaspaDollar/status/2128869480243884421 (4 Dec 15:10:11Z): \"$KSD will be quantum ready.\" The whitepaper https://kaspadollar.com/whitepaper oracle uses KIP-16 OpZkPrecompile, which rusty-kaspa #1196 https://github.com/kaspanet/rusty-kaspa/pull/1196 (11 Dec) deprecates for new scripts; core detail is in the master https://github.com/STP-KAS/kaspa-master-file. Design https://kaspadollar.com/how-it-works parameters stay preliminary. No code repository or deployed KSD covenant found; not desk-tested. Prior cell (to 13 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-13-dec-2026.",
+      "note": "Third-party design, led by @asaefstroem. Fundraiser: the home page https://kaspadollar.com/ shows \"1,157,665 of 5,000,000 KAS has been raised so far\" (23.1%; read 14 Dec, server Date 06:44:04Z). The docs page https://kaspadollar.com/docs says \"72% pays for building, representing and promoting the project, and the remaining 28% pays for the audit\" and keeps the 1 Jan 2027 close and refund terms. @KaspaDollar 2128096858316906770 https://x.com/KaspaDollar/status/2128096858316906770 (2 Dec 12:00:03Z): \"1,000,000 $KAS, 1000+ donations\"; 2128869480243884421 https://x.com/KaspaDollar/status/2128869480243884421 (4 Dec 15:10:11Z): \"$KSD will be quantum ready.\" The whitepaper https://kaspadollar.com/whitepaper oracle uses KIP-16 OpZkPrecompile, which rusty-kaspa #1196 https://github.com/kaspanet/rusty-kaspa/pull/1196 (11 Dec) deprecates for new scripts; core detail is in the master https://github.com/STP-KAS/kaspa-master-file. Design https://kaspadollar.com/how-it-works parameters stay preliminary. No code repository or deployed KSD covenant found; not desk-tested. Prior cell (to 14 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-14-dec-2026.",
       "sources": [
         "https://x.com/KaspaDollar/status/2117587606305206610",
         "https://kaspadollar.com/how-it-works",
@@ -639,7 +643,7 @@
         "https://x.com/KaspaDollar/status/2121577709294043570",
         "https://x.com/asaefstroem/status/2121587962475606338"
       ],
-      "checked": "2026-11-15"
+      "checked": "2026-12-14"
     },
     {
       "name": "OPred prediction market (Manyfest, maxibitcat)",
