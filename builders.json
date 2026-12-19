@@ -1,7 +1,7 @@
 {
   "repo": "STP-KAS/kaspa-builders",
   "companion": "https://github.com/STP-KAS/kaspa-master-file",
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "scope": "Third-party Kaspa builders, products, community accounts and research, and stp's own apps, under the master/builders split rule of 4 Oct 2026. Not Kaspa core, not KIPs, not endorsements.",
   "chips": {
     "experiment": "Code exists and part of it was checked (on chain or by a build); research, not a product.",
@@ -578,8 +578,9 @@
       "url": "https://github.com/RossKU/kob/commit/3a5f082b1e062a2ff432a0729ae5cca4d0d2319e",
       "page": "entries/rossku-kob.md",
       "chip": "catalog",
-      "note": "Third-party KOB/Argent work; not audited, not desk-tested. Current master e239488e https://github.com/RossKU/kob/commit/e239488ee6fb4f2183f6db94b9ca4db6bbcd301e (6 Dec 10:01:13Z, \"web tests: a direct fill that loses twice is one not-filled row or two\"), 1155 commits after f433be75 (compare https://github.com/RossKU/kob/compare/f433be75...e239488e). Issues #2 to #7 were opened by github-actions[bot] as \"Wallet release drift\" notices; #6 https://github.com/RossKU/kob/issues/6 and #7 https://github.com/RossKU/kob/issues/7 are open, #7 (10 Dec): \"Wallet release drift: KasWare 0.11.10 (KOB tested with 0.11.8), Kaspire 0.5.35 (KOB tested with 0.5.34)\". Tag remains v0.1.0. Earlier author commit messages are in the prior cells. Prior cell (to 13 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-13-dec-2026.",
+      "note": "Third-party KOB/Argent work; not audited, not desk-tested. Current master 894af0b6 https://github.com/RossKU/kob/commit/894af0b61685eeb1a36f181fd59e1e3bbb1130fe (18 Dec 17:56:55Z, \"web: vite 8.3.7 (GHSA-p4f5-76q4-ffq7)\"), 3 commits after e239488e (compare https://github.com/RossKU/kob/compare/e239488e...894af0b6; also fa311886 landing-only host and dc3a0375 serde/ark-crypto-primitives deps bump + silverc unzip fallback). Open github-actions[bot] \"Wallet release drift\" issues: #6 https://github.com/RossKU/kob/issues/6, #7 https://github.com/RossKU/kob/issues/7, #8 https://github.com/RossKU/kob/issues/8 (16 Dec, KasWare 0.11.11) and #9 https://github.com/RossKU/kob/issues/9 (18 Dec 11:18:30Z: \"Wallet release drift: KasWare 0.11.12 (KOB tested with 0.11.8), Kaspire 0.5.35 (KOB tested with 0.5.34)\"). Tag remains v0.1.0. Earlier author commit messages are in the prior cells. Prior cell (to 19 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-19-dec-2026.",
       "sources": [
+        "https://github.com/RossKU/kob/commit/894af0b61685eeb1a36f181fd59e1e3bbb1130fe",
         "https://github.com/RossKU/kob/commit/9d8030c9b1aca370af2315230c15920c021e39a2",
         "https://github.com/RossKU/kob/blob/9d8030c9b1aca370af2315230c15920c021e39a2/docs/argent-port-compare.md",
         "https://github.com/RossKU/kob/blob/9d8030c9b1aca370af2315230c15920c021e39a2/docs/argent-feedback.md",
@@ -598,9 +599,10 @@
         "https://github.com/RossKU/kob/commit/803d6c08568f7d5469c235939c74c92a09847e2c",
         "https://github.com/RossKU/kob/commit/9c0bd2fa37030a5e5e49a4ca7169e30dd2b59231",
         "https://github.com/RossKU/kob/commit/694868deae2af919253986c85b90914349ac2933",
-        "https://github.com/RossKU/kob/commit/f433be75e723b2333f0bb5d21e72af9a665d35c9"
+        "https://github.com/RossKU/kob/commit/f433be75e723b2333f0bb5d21e72af9a665d35c9",
+        "https://github.com/RossKU/kob/issues/9"
       ],
-      "checked": "2026-11-15"
+      "checked": "2026-12-19"
     },
     {
       "name": "Argent: desk results (8 Oct)",
@@ -639,7 +641,7 @@
       "url": "https://x.com/KaspaDollar/status/2117587606305206610",
       "page": "entries/kaspadollar.md",
       "chip": "claim",
-      "note": "Third-party design, led by @asaefstroem. Fundraiser: the home page https://kaspadollar.com/ shows \"1,794,067 of 5,000,000 KAS has been raised so far\" (35.8%; read 17 Dec, server Date 18:00:15Z). @KaspaDollar 2132799178413916217 https://x.com/KaspaDollar/status/2132799178413916217 (15 Dec 11:25:24Z): \"A 2021-era miner just donated 500,000 $KAS to $KSD.\" The docs page https://kaspadollar.com/docs says \"72% pays for building, representing and promoting the project, and the remaining 28% pays for the audit\" and keeps the 1 Jan 2027 close and refund terms. @KaspaDollar 2128096858316906770 https://x.com/KaspaDollar/status/2128096858316906770 (2 Dec 12:00:03Z): \"1,000,000 $KAS, 1000+ donations\"; 2128869480243884421 https://x.com/KaspaDollar/status/2128869480243884421 (4 Dec 15:10:11Z): \"$KSD will be quantum ready.\" The whitepaper https://kaspadollar.com/whitepaper oracle uses KIP-16 OpZkPrecompile, which rusty-kaspa #1196 https://github.com/kaspanet/rusty-kaspa/pull/1196 (11 Dec) deprecates for new scripts; core detail is in the master https://github.com/STP-KAS/kaspa-master-file. Design https://kaspadollar.com/how-it-works parameters stay preliminary. No code repository or deployed KSD covenant found; not desk-tested. Prior cell (to 17 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-17-dec-2026.",
+      "note": "Third-party design, led by @asaefstroem. Fundraiser: the home page https://kaspadollar.com/ shows \"1,923,860 of 5,000,000 KAS has been raised so far\" (38.5%; read 19 Dec, server Date 06:40:08Z). @KaspaDollar 2132799178413916217 https://x.com/KaspaDollar/status/2132799178413916217 (15 Dec 11:25:24Z): \"A 2021-era miner just donated 500,000 $KAS to $KSD.\" The docs page https://kaspadollar.com/docs says \"72% pays for building, representing and promoting the project, and the remaining 28% pays for the audit\" and keeps the 1 Jan 2027 close and refund terms. @KaspaDollar 2128096858316906770 https://x.com/KaspaDollar/status/2128096858316906770 (2 Dec 12:00:03Z): \"1,000,000 $KAS, 1000+ donations\"; 2128869480243884421 https://x.com/KaspaDollar/status/2128869480243884421 (4 Dec 15:10:11Z): \"$KSD will be quantum ready.\" The whitepaper https://kaspadollar.com/whitepaper oracle uses KIP-16 OpZkPrecompile, which rusty-kaspa #1196 https://github.com/kaspanet/rusty-kaspa/pull/1196 (11 Dec) deprecates for new scripts; core detail is in the master https://github.com/STP-KAS/kaspa-master-file. Design https://kaspadollar.com/how-it-works parameters stay preliminary. No code repository or deployed KSD covenant found; not desk-tested. Prior cell (to 19 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-19-dec-2026.",
       "sources": [
         "https://x.com/KaspaDollar/status/2117587606305206610",
         "https://kaspadollar.com/how-it-works",
@@ -650,7 +652,7 @@
         "https://x.com/asaefstroem/status/2121587962475606338",
         "https://x.com/KaspaDollar/status/2132799178413916217"
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-19"
     },
     {
       "name": "OPred prediction market (Manyfest, maxibitcat)",
