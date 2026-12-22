@@ -93,6 +93,13 @@ The [roadmap/funding page](https://kaspadollar.com/docs) publishes fundraising a
 - Home page funding counter 639,810 of 5,000,000 KAS (12.7% as shown on the page) at the 15 Nov read (627,520, 12.5%, on 14 Nov). The "Recent donations" and "Leaderboard" sections were not in the served home page HTML at this read.
 - KaspaDollar on X ([2121577709294043570](https://x.com/KaspaDollar/status/2121577709294043570), 14 Nov 12:15:17Z): "628,030 of 5,000,000 $KAS has been raised with over 800 donations." asaefstroem, replying to a question about the 1 January end ([2121587962475606338](https://x.com/asaefstroem/status/2121587962475606338), 12:56:02Z): "A raise needs an end date. Building this properly means some of us leaving our jobs to work on this full time, and that is impossible to do if the raise stays open without a deadline."
 
+## 19 to 22 Dec 2026: funding counter, close time (site read 22 Dec 07:42 CET, server Date 06:42:12Z; not desk-checked)
+
+**Caveat: third-party, not audited, not desk-checked; the authors' own words.**
+
+- The home page no longer prints the counter in its served HTML; the embedded page data carries `raised:2727244` (2,727,244 of 5,000,000 KAS, 54.5%), up from 1,923,860 (38.4%) on 19 Dec. The published address `kaspa:qpy0rvs9mkfa66vnhre4dwsc4c0nu8jhvk0jlfzvq7x8pejjezpujpyrwecl6` holds 2,727,244.67433121 KAS on [api.kaspa.org](https://api.kaspa.org/addresses/kaspa:qpy0rvs9mkfa66vnhre4dwsc4c0nu8jhvk0jlfzvq7x8pejjezpujpyrwecl6/balance) (read 22 Dec 06:48Z).
+- The [roadmap/funding](https://kaspadollar.com/docs) page now says the fundraiser "closes on 1 January 2027 23:59:59 UTC" (the 19 Dec text said "closes on 1 January 2027"); the refund and send-before lines carry the same UTC time.
+
 ## Limits and sources
 
 No public code repository or deployed KaspaDollar covenant was found in this sweep. The site and answers are project statements, not desk tests. No price or investment judgement.

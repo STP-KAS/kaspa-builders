@@ -1,7 +1,7 @@
 {
   "repo": "STP-KAS/kaspa-builders",
   "companion": "https://github.com/STP-KAS/kaspa-master-file",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "scope": "Third-party Kaspa builders, products, community accounts and research, and stp's own apps, under the master/builders split rule of 4 Oct 2026. Not Kaspa core, not KIPs, not endorsements.",
   "chips": {
     "experiment": "Code exists and part of it was checked (on chain or by a build); research, not a product.",
@@ -641,7 +641,7 @@
       "url": "https://x.com/KaspaDollar/status/2117587606305206610",
       "page": "entries/kaspadollar.md",
       "chip": "claim",
-      "note": "Third-party design, led by @asaefstroem. Fundraiser: the home page https://kaspadollar.com/ shows \"1,923,860 of 5,000,000 KAS has been raised so far\" (38.4%; read 19 Dec, server Date 06:40:08Z). @KaspaDollar 2132799178413916217 https://x.com/KaspaDollar/status/2132799178413916217 (15 Dec 11:25:24Z): \"A 2021-era miner just donated 500,000 $KAS to $KSD.\" The docs page https://kaspadollar.com/docs says \"72% pays for building, representing and promoting the project, and the remaining 28% pays for the audit\" and keeps the 1 Jan 2027 close and refund terms. @KaspaDollar 2128096858316906770 https://x.com/KaspaDollar/status/2128096858316906770 (2 Dec 12:00:03Z): \"1,000,000 $KAS, 1000+ donations\"; 2128869480243884421 https://x.com/KaspaDollar/status/2128869480243884421 (4 Dec 15:10:11Z): \"$KSD will be quantum ready.\" The whitepaper https://kaspadollar.com/whitepaper oracle uses KIP-16 OpZkPrecompile, which rusty-kaspa #1196 https://github.com/kaspanet/rusty-kaspa/pull/1196 (11 Dec) deprecates for new scripts; core detail is in the master https://github.com/STP-KAS/kaspa-master-file. Design https://kaspadollar.com/how-it-works parameters stay preliminary. No code repository or deployed KSD covenant found; not desk-tested. Prior cell (to 19 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-19-dec-2026.",
+      "note": "Third-party design, led by @asaefstroem. Fundraiser: the home page https://kaspadollar.com/ counter is now drawn client-side; the served page data carries raised:2727244 KAS of 5,000,000 (54.5%; read 22 Dec, server Date 06:42:12Z), matching the published address balance on api.kaspa.org https://api.kaspa.org/addresses/kaspa:qpy0rvs9mkfa66vnhre4dwsc4c0nu8jhvk0jlfzvq7x8pejjezpujpyrwecl6/balance (2,727,244.67433121 KAS, 22 Dec 06:48Z). @KaspaDollar 2132799178413916217 https://x.com/KaspaDollar/status/2132799178413916217 (15 Dec 11:25:24Z): \"A 2021-era miner just donated 500,000 $KAS to $KSD.\" The docs page https://kaspadollar.com/docs says \"72% pays for building, representing and promoting the project, and the remaining 28% pays for the audit\" and keeps the refund terms; the close now reads \"1 January 2027 23:59:59 UTC\". @KaspaDollar 2128096858316906770 https://x.com/KaspaDollar/status/2128096858316906770 (2 Dec 12:00:03Z): \"1,000,000 $KAS, 1000+ donations\"; 2128869480243884421 https://x.com/KaspaDollar/status/2128869480243884421 (4 Dec 15:10:11Z): \"$KSD will be quantum ready.\" The whitepaper https://kaspadollar.com/whitepaper oracle uses KIP-16 OpZkPrecompile, which rusty-kaspa #1196 https://github.com/kaspanet/rusty-kaspa/pull/1196 (11 Dec) deprecates for new scripts; core detail is in the master https://github.com/STP-KAS/kaspa-master-file. Design https://kaspadollar.com/how-it-works parameters stay preliminary. No code repository or deployed KSD covenant found; not desk-tested. Prior cell (to 22 Dec): SNAPSHOT-HISTORY https://github.com/STP-KAS/kaspa-builders/blob/main/SNAPSHOT-HISTORY.md#moved-from-readme-on-22-dec-2026.",
       "sources": [
         "https://x.com/KaspaDollar/status/2117587606305206610",
         "https://kaspadollar.com/how-it-works",
@@ -650,9 +650,10 @@
         "https://x.com/KaspaDollar/status/2119399540528726296",
         "https://x.com/KaspaDollar/status/2121577709294043570",
         "https://x.com/asaefstroem/status/2121587962475606338",
-        "https://x.com/KaspaDollar/status/2132799178413916217"
+        "https://x.com/KaspaDollar/status/2132799178413916217",
+        "https://kaspadollar.com/"
       ],
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "name": "OPred prediction market (Manyfest, maxibitcat)",
@@ -667,6 +668,19 @@
         "https://x.com/michaelsuttonil/status/2120497332407894432"
       ],
       "checked": "2026-11-12"
+    },
+    {
+      "name": "KasSigner (InKasWeRust): offline signer",
+      "url": "https://github.com/InKasWeRust/KasSigner",
+      "page": "entries/kassigner.md",
+      "chip": "catalog",
+      "note": "Third-party offline signing device firmware for Kaspa, written in Rust (InKasWeRust/KasSigner, GPL-3.0; description \"Offline Signer, Seedmanager, Stego backup for Kaspa 100% RUST\"). Release v1.1.3 https://github.com/InKasWeRust/KasSigner/releases/tag/v1.1.3 (published 22 Dec 00:00:30Z; tag v1.1.3 at d6ea736e https://github.com/InKasWeRust/KasSigner/commit/d6ea736ed5db05a85edb488d1c099ce88e46a09c). Per the release notes: on v1.1.2 a wipe left the seed words and keys in memory until power-off, and on an unlocked unit they \"could be read over USB\"; v1.1.3 clears them at once (reported by @umqualquer85; until updated, \"power the unit off after use\"). It also adds the ESP32-P4 chip revision 3.2 (p4v3), a Signing Keys screen, and follows rusty-kaspa 2.3.0. Builds listed for M5Stack CoreS3 and Waveshare ESP32-S3-Touch-LCD-2 units. Release notes only; not desk-tested, not audited. The separate iOS companion (kas-builder/KasSigner-iOS) is in the wallets entry https://github.com/STP-KAS/kaspa-builders/blob/main/entries/wallets-kcc20.md.",
+      "sources": [
+        "https://github.com/InKasWeRust/KasSigner",
+        "https://github.com/InKasWeRust/KasSigner/releases/tag/v1.1.3",
+        "https://github.com/InKasWeRust/KasSigner/blob/v1.1.3/CHANGELOG.md"
+      ],
+      "checked": "2026-12-22"
     }
   ]
 }
