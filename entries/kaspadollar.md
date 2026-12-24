@@ -105,3 +105,8 @@ The [roadmap/funding page](https://kaspadollar.com/docs) publishes fundraising a
 No public code repository or deployed KaspaDollar covenant was found in this sweep. The site and answers are project statements, not desk tests. No price or investment judgement.
 
 Sources: the linked X posts and public pages above; raw public reads retained in the watch desk's 5 Nov raw directory.
+
+## 24 Dec 2026 check
+
+- Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-24 18:12:24Z): `raised:4134294` of 5,000,000 KAS (82.6%).
+- Live address balance on `api.kaspa.org` (2026-12-24 18:17Z): `413,429,470,911,036` sompis (4,134,294.70911036 KAS).

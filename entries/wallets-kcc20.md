@@ -263,3 +263,10 @@ forbole/kastle #369 KCC-20 UI surface merged 2026-10-01T13:48:30Z into feature b
 - Opened by leobragaz: [#463](https://github.com/forbole/kastle/pull/463) "fix(history): USD value on every KCC-20, EVM KAS and ERC-20 row" (09:46:03Z, head `77d451f3`) and [#464](https://github.com/forbole/kastle/pull/464) "fix(ui): holding values keep 8 decimals instead of reading $0.00" (12:02:11Z, head `5a23cc20`); bot reviews only.
 - No new Kastle release: latest is still v2.62.2. Release PR [#454](https://github.com/forbole/kastle/pull/454) "chore(main): release 2.63.0" open, head `8258c625`.
 - Kaspire: no new release after v0.11.109; main still `9f77f9fa`.
+
+## 24 Dec 2026 check
+
+- **Kastle (`forbole/kastle`):** [v2.64.2](https://github.com/forbole/kastle/releases/tag/v2.64.2) published 23 Dec 04:39:38Z (bug fix [#526](https://github.com/forbole/kastle/pull/526): sweep submit stall). `main` at [`c1d6a1c1`](https://github.com/forbole/kastle/commit/c1d6a1c1) (23 Dec 07:06:37Z, [#523](https://github.com/forbole/kastle/pull/523) UTXO combining UI screens merged). Open PRs: [#530](https://github.com/forbole/kastle/pull/530) (release 2.65.0), [#531](https://github.com/forbole/kastle/pull/531) (wire UTXO combining), [#532](https://github.com/forbole/kastle/pull/532) (fix(evm)).
+- **Kaspire (`KaspaHUB21/Kaspire-Kaspa-Wallet`):** 24 Dec releases [v0.11.163](https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/v0.11.163) (15:12:02Z, dot.k trading paused, ZKAS, TN10 OTS), [extension-v0.5.36](https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/extension-v0.5.36) (15:29:11Z, dot.k trading paused), [ios-v0.2.64](https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/ios-v0.2.64) (16:00:18Z), [v0.11.164](https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/releases/tag/v0.11.164) (16:28:32Z, Android Build 312, ZKAS change display); `main` at [`168a58f7`](https://github.com/KaspaHUB21/Kaspire-Kaspa-Wallet/commit/168a58f7).
+- **KasanovaWallet:** announced v0.9.4 on X ([2135859093973672325](https://x.com/KasanovaWallet/status/2135859093973672325), 23 Dec 22:04:25Z).
+- Release notes only; not desk-tested.
