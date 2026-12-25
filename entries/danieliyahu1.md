@@ -66,3 +66,7 @@ kas-odds tip 876f064 (23 Sep 08:01Z). Commits since 851e114 count a homepage vis
 ## 24 Dec 2026 check
 
 - [danieliyahu1/kaspa-pulse #1](https://github.com/danieliyahu1/kaspa-pulse/pull/1) merged 24 Dec 15:23:22Z (`05cf3a48`, "feat: rebuild the globe as a satellite-atlas overwatch"; `main` pinned [`70e235b3`](https://github.com/danieliyahu1/kaspa-pulse/commit/70e235b3)). Third-party; not desk-tested.
+
+## 25 Dec 2026 check
+
+- [danieliyahu1/kaspa-pulse](https://github.com/danieliyahu1/kaspa-pulse) updated 24 Dec (19:30:11Z–20:37:26Z): [`f3c0d4d7`](https://github.com/danieliyahu1/kaspa-pulse/commit/f3c0d4d7) adds live app link `https://kaspa-pulse.danieliyahu.com/` to README, [`7620f308`](https://github.com/danieliyahu1/kaspa-pulse/commit/7620f308) ("fix: pulse only the first city to hear each sampled block"), [`f17b693f`](https://github.com/danieliyahu1/kaspa-pulse/commit/f17b693f) ("fix: stop caches pairing a stale bundle with a new index"), `main` pinned [`f39c8072`](https://github.com/danieliyahu1/kaspa-pulse/commit/f39c807201ab37b1eeb802c2a9fbc81332c28c57) (24 Dec 20:37:26Z). Third-party; not desk-tested.

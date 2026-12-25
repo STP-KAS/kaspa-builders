@@ -110,3 +110,9 @@ Sources: the linked X posts and public pages above; raw public reads retained in
 
 - Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-24 18:12:24Z): `raised:4134294` of 5,000,000 KAS (82.6%).
 - Live address balance on `api.kaspa.org` (2026-12-24 18:17Z): `413,429,470,911,036` sompis (4,134,294.70911036 KAS).
+
+## 25 Dec 2026 check
+
+- Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-25 06:46:24Z): `raised:4701226` of 5,000,000 KAS (94.02%).
+- Live address balance on `api.kaspa.org` (2026-12-25 06:47:17Z): `470,122,665,174,416` sompis (4,701,226.65174416 KAS).
+- `@asaefstroem` X post [2136340758353584225](https://x.com/asaefstroem/status/2136340758353584225) (2026-12-25 05:58:22Z): "there is currently a followup for v1.2 where redeeming against the lowest collateralization ratio gives the redeemer the most KAS meaning that the higher yours is the less likely you are to be redeemed against."
