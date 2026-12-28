@@ -116,3 +116,11 @@ Sources: the linked X posts and public pages above; raw public reads retained in
 - Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-25 06:46:24Z): `raised:4701226` of 5,000,000 KAS (94.02%).
 - Live address balance on `api.kaspa.org` (2026-12-25 06:47:17Z): `470,122,665,174,416` sompis (4,701,226.65174416 KAS).
 - `@asaefstroem` X post [2136340758353584225](https://x.com/asaefstroem/status/2136340758353584225) (2026-12-25 05:58:22Z): "there is currently a followup for v1.2 where redeeming against the lowest collateralization ratio gives the redeemer the most KAS meaning that the higher yours is the less likely you are to be redeemed against."
+
+## 28 Dec 2026 check
+
+- Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-28 06:52:50Z): `raised:5140100` of 5,000,000 KAS (displayed 102.8%).
+- Live address balance on `api.kaspa.org` (2026-12-28 06:52:50Z): `514,010,034,632,092` sompis (5,140,100.34632092 KAS).
+- `@KaspaDollar` [2136468407469867019](https://x.com/KaspaDollar/status/2136468407469867019) (2026-12-25 14:25:36Z): "The point is that we as a community came together and funded an extremely important initiative that will show the way towards a new era on $KAS."
+- `@KaspaDollar` [2136794757498368276](https://x.com/KaspaDollar/status/2136794757498368276) (2026-12-26 12:02:24Z): "$KSD was a placeholder ticker and as promised it is now your chance to decide on ticker names for the KaspaDollar token! Share your suggestions in the comments!"
+- `@KaspaDollar` [2137123105177010483](https://x.com/KaspaDollar/status/2137123105177010483) (2026-12-27 09:47:08Z): "Thank you for all your help $KAS. Here are your top 4 suggestions. This is the official poll which will finalize the name for KaspaDollar!"

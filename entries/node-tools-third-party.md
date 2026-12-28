@@ -47,3 +47,9 @@ supertypo/simply-kaspa-dnsseeder v0.9.6 (25 Sep 07:03Z): dead nodes were kept al
 - Kaspa Core R&D Telegram ([15610](https://t.me/kasparnd/15610), 6 Aug 2026 02:52Z): "automatic TCP hole punching between private/NATed nodes is now working (on devnet)"; the post calls branch `rk-with-tcp` of [elldeeone/rusty-kaspa](https://github.com/elldeeone/rusty-kaspa) "my public branch" and asks for mainnet testers. That branch tip is [`09fc0ba5`](https://github.com/elldeeone/rusty-kaspa/commit/09fc0ba5c03f5c4a1c3b981be50f1e10606024c8) (25 Aug 02:44:45Z, "fix(libp2p): allow DCUtR after private probe"; GitHub read 9 Nov). Fork branch, no pull on kaspanet/rusty-kaspa.
 - Ori Newman ([16463](https://t.me/kasparnd/16463), 9 Nov 18:02Z) says his [rusty-kaspa#1165](https://github.com/kaspanet/rusty-kaspa/pull/1165) "Support hole punching via LibP2p" is "Inspired by @elldeeone's implementation" and uses UDP hole punching instead.
 - The master keeps: #1165 (kaspanet pull) in its "P2P hole punching" row.
+
+## 28 Dec 2026 check
+
+- supertypo/simply-kaspa-dnsseeder [v1.0.0](https://github.com/supertypo/simply-kaspa-dnsseeder/releases/tag/v1.0.0) published 25 Dec 14:18:51Z by supertypo, tag target [`d48fc3e3`](https://github.com/supertypo/simply-kaspa-dnsseeder/commit/d48fc3e3). Release notes: "First stable release." "Works with testnet-14: run with `--network-id testnet-14 --seeder <ip>:16811 --min-protocol-version 12`". "The redb memory leak fix now comes from upstream (redb 5.0.1), replacing the patched fork used since v0.9.5". "Updated to rusty-kaspa 2.3.0". Previous release v0.9.6 (25 Sep 07:03:20Z).
+- supertypo/docker-rusty-kaspa [v2.3.0-tn14.1](https://github.com/supertypo/docker-rusty-kaspa/releases/tag/v2.3.0-tn14.1) published 25 Dec 13:17:42Z by supertypo, prerelease; the release body links the rusty-kaspa v2.3.0-tn14.1 release.
+- Release notes only; not desk-tested.

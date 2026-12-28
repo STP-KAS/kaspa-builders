@@ -195,3 +195,9 @@ Read 20 Oct ~07:55 CEST from the commit list (31 commits on `master` from 19 Oct
 
 - Current master [`f433be75`](https://github.com/RossKU/kob/commit/f433be75e723b2333f0bb5d21e72af9a665d35c9) (14 Nov 09:10:55Z, "docs: x402 specs name the v2 authorization versions of the code"); 3 commits ahead of `694868de`, the other two "kob-cli: cancel and sweep print token ids in full" and "kob-protocol: gate the measuring budget on the engine feature".
 - Tag remains v0.1.0.
+
+## 28 Dec 2026 check
+
+- RossKU/kob `master` [`526ee518`](https://github.com/RossKU/kob/commit/526ee518) (27 Dec 08:48:20Z, "docs: the maintainer runs no mainnet service"), 12 commits after [`894af0b6`](https://github.com/RossKU/kob/commit/894af0b6) ([compare](https://github.com/RossKU/kob/compare/894af0b6...526ee518)).
+- Open github-actions[bot] issues: [#11](https://github.com/RossKU/kob/issues/11) (25 Dec 12:12:59Z, "Wallet release drift: KasWare 0.12.3 (KOB tested with 0.11.8), Kaspire 0.5.36 (KOB tested with 0.5.34)") and [#12](https://github.com/RossKU/kob/issues/12) (26 Dec 11:41:16Z, "Wallet release drift: KasWare 0.12.4 (KOB tested with 0.11.8), Kaspire 0.5.36 (KOB tested with 0.5.34)").
+- Not audited, not desk-tested.
