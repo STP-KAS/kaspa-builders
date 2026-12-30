@@ -53,3 +53,10 @@ supertypo/simply-kaspa-dnsseeder v0.9.6 (25 Sep 07:03Z): dead nodes were kept al
 - supertypo/simply-kaspa-dnsseeder [v1.0.0](https://github.com/supertypo/simply-kaspa-dnsseeder/releases/tag/v1.0.0) published 25 Dec 14:18:51Z by supertypo, tag target [`d48fc3e3`](https://github.com/supertypo/simply-kaspa-dnsseeder/commit/d48fc3e3). Release notes: "First stable release." "Works with testnet-14: run with `--network-id testnet-14 --seeder <ip>:16811 --min-protocol-version 12`". "The redb memory leak fix now comes from upstream (redb 5.0.1), replacing the patched fork used since v0.9.5". "Updated to rusty-kaspa 2.3.0". Previous release v0.9.6 (25 Sep 07:03:20Z).
 - supertypo/docker-rusty-kaspa [v2.3.0-tn14.1](https://github.com/supertypo/docker-rusty-kaspa/releases/tag/v2.3.0-tn14.1) published 25 Dec 13:17:42Z by supertypo, prerelease; the release body links the rusty-kaspa v2.3.0-tn14.1 release.
 - Release notes only; not desk-tested.
+
+
+## 30 Dec 2026 check
+
+- getumbrel/umbrel-apps [#6965](https://github.com/getumbrel/umbrel-apps/pull/6965) "Update rusty-kaspad to v2.3.0" (elldeeone, opened 28 Dec 12:56:24Z, head `f1b9fc68`) is open; its body: "Updates Rusty Kaspad from `v2.1.0` to `v2.3.0`".
+- aspectron/kaspa-ng [#69](https://github.com/aspectron/kaspa-ng/pull/69) "Upgrade Rusty Kaspa to 2.3.0 and restore cross-platform CI" (elldeeone, opened 29 Dec 00:12:57Z) is open.
+- Not desk-tested.

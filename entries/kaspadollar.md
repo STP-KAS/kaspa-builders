@@ -124,3 +124,10 @@ Sources: the linked X posts and public pages above; raw public reads retained in
 - `@KaspaDollar` [2136468407469867019](https://x.com/KaspaDollar/status/2136468407469867019) (2026-12-25 14:25:36Z): "The point is that we as a community came together and funded an extremely important initiative that will show the way towards a new era on $KAS."
 - `@KaspaDollar` [2136794757498368276](https://x.com/KaspaDollar/status/2136794757498368276) (2026-12-26 12:02:24Z): "$KSD was a placeholder ticker and as promised it is now your chance to decide on ticker names for the KaspaDollar token! Share your suggestions in the comments!"
 - `@KaspaDollar` [2137123105177010483](https://x.com/KaspaDollar/status/2137123105177010483) (2026-12-27 09:47:08Z): "Thank you for all your help $KAS. Here are your top 4 suggestions. This is the official poll which will finalize the name for KaspaDollar!"
+
+
+## 30 Dec 2026 check
+
+- Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-30 12:18:21Z): `raised:5145231` of 5,000,000 KAS (displayed 102.9%).
+- Live address balance on `api.kaspa.org` (2026-12-30 12:18:21Z): `514,523,145,448,657` sompis (5,145,231.45448657 KAS).
+- `@KaspaDollar` [2137802851535724974](https://x.com/KaspaDollar/status/2137802851535724974) (2026-12-29 06:48:12Z): "Therefore the $USDK ticker will not be used for @KaspaDollar." "Therefore the $KUSD ticker will not be used either due to similarity." and "In the absence of other strong ticker contenders, it is now finalized that $KSD will remain the ticker for @KaspaDollar."

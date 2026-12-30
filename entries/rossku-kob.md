@@ -201,3 +201,10 @@ Read 20 Oct ~07:55 CEST from the commit list (31 commits on `master` from 19 Oct
 - RossKU/kob `master` [`526ee518`](https://github.com/RossKU/kob/commit/526ee518) (27 Dec 08:48:20Z, "docs: the maintainer runs no mainnet service"), 12 commits after [`894af0b6`](https://github.com/RossKU/kob/commit/894af0b6) ([compare](https://github.com/RossKU/kob/compare/894af0b6...526ee518)).
 - Open github-actions[bot] issues: [#11](https://github.com/RossKU/kob/issues/11) (25 Dec 12:12:59Z, "Wallet release drift: KasWare 0.12.3 (KOB tested with 0.11.8), Kaspire 0.5.36 (KOB tested with 0.5.34)") and [#12](https://github.com/RossKU/kob/issues/12) (26 Dec 11:41:16Z, "Wallet release drift: KasWare 0.12.4 (KOB tested with 0.11.8), Kaspire 0.5.36 (KOB tested with 0.5.34)").
 - Not audited, not desk-tested.
+
+
+## 30 Dec 2026 check
+
+- RossKU/kob `master` [`db0141e1`](https://github.com/RossKU/kob/commit/db0141e1055969781453e4c06bd2968f43b7c03f) (30 Dec 05:41:37Z, "argent: publish the app artifacts in current Argent's layout too"), after [`8fbcdb07`](https://github.com/RossKU/kob/commit/8fbcdb07ba06cad2968aae1b937bce2792ae9030) (29 Dec 14:13:15Z, "docs: the KOB1 template table lists the hashes this build pins"); `db0141e1` is 14 commits after [`894af0b6`](https://github.com/RossKU/kob/commit/894af0b6) ([compare](https://github.com/RossKU/kob/compare/894af0b6...db0141e1)).
+- Open github-actions[bot] issues #11 and #12 unchanged.
+- Not audited, not desk-tested.
