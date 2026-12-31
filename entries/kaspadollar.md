@@ -131,3 +131,9 @@ Sources: the linked X posts and public pages above; raw public reads retained in
 - Home page served data (`https://kaspadollar.com/`, server `Date` 2026-12-30 12:18:21Z): `raised:5145231` of 5,000,000 KAS (displayed 102.9%).
 - Live address balance on `api.kaspa.org` (2026-12-30 12:18:21Z): `514,523,145,448,657` sompis (5,145,231.45448657 KAS).
 - `@KaspaDollar` [2137802851535724974](https://x.com/KaspaDollar/status/2137802851535724974) (2026-12-29 06:48:12Z): "Therefore the $USDK ticker will not be used for @KaspaDollar." "Therefore the $KUSD ticker will not be used either due to similarity." and "In the absence of other strong ticker contenders, it is now finalized that $KSD will remain the ticker for @KaspaDollar."
+
+## 31 Dec 2026 check
+
+- Home page served data ([kaspadollar.com](https://kaspadollar.com/), server date 2026-12-31 06:48:28Z): `raised:5155233` of 5,000,000 KAS (displayed 103.1%).
+- Live address balance on [api.kaspa.org](https://api.kaspa.org/addresses/kaspa:qpy0rvs9mkfa66vnhre4dwsc4c0nu8jhvk0jlfzvq7x8pejjezpujpyrwecl6/balance) (2026-12-31 06:48:28Z): 515,523,345,448,657 sompis (5,155,233.45448657 KAS).
+- Third-party; not desk-checked.
